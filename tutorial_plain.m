@@ -51,7 +51,8 @@
 %
 % [2] G. Dessena, "A tutorial for the complex-valued partitioning version of
 % the improved Loewner Framework for modal analysis," Software, Universidad
-% Carlos III de Madrid, 2026.
+% Carlos III de Madrid, 2026. doi: <https://doi.org/10.5281/zenodo.24756623
+% 10.5281/zenodo.24756623>.
 %% Setup
 % The repository folder and its |Utilities| subfolder are added to the path;
 % run the tutorial from the repository folder. Set |pickManually = false| to
@@ -296,7 +297,8 @@ warning(warnState);
 %
 % [2] G. Dessena, "A tutorial for the complex-valued partitioning version of
 % the improved Loewner Framework for modal analysis," Software, Universidad
-% Carlos III de Madrid, 2026.
+% Carlos III de Madrid, 2026. doi: <https://doi.org/10.5281/zenodo.24756623
+% 10.5281/zenodo.24756623>.
 %
 % [3] G. Dessena and M. Civera, "Improved tangential interpolation-based
 % multi-input multi-output modal analysis of a full aircraft," European Journal
