@@ -14,8 +14,9 @@ function [sysIDReduced, clusterData, modeStab, selectedModes] = ...
 %
 %   Evaluates the stability of the identified poles (frequency, damping
 %   ratio and mode shape) across consecutive model orders, draws the
-%   stabilisation diagram and returns the poles selected on it. Called by
-%   tutorial_plain.m on the output of iLF.m. Optional inputs from
+%   stabilisation diagram and returns the poles selected on it. Its input
+%   is the first output of an identification routine such as iLF.m.
+%   Optional inputs from
 %   fileHandle onwards may be omitted or passed as [] to take their
 %   defaults.
 %

@@ -1,0 +1,44 @@
+{
+  "title": "A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis",
+  "upload_type": "software",
+  "description": "<p>MATLAB tutorial for the complex-valued improved Loewner Framework (C-iLF) of the preprint \"Complex-valued data partitioning for experimental modal analysis with the Loewner Framework\" (arXiv:2612.02349). The function iLF.m identifies modal parameters from SISO, SIMO and MIMO frequency response functions with either the complex-valued or the standard real-valued formulation. The live script tutorial.mlx, also given as the plain script tutorial_plain.m and as a PDF, applies the C-iLF to the noise-free six-degree-of-freedom system of the preprint: it identifies the system over a sweep of model orders, builds the stabilisation diagram, on which the poles are selected by hand, compares the selected modes with the analytical ones, and compares the size of the Loewner matrix and the run time with those of the standard iLF. The code needs MATLAB only, with no toolbox.</p>",
+  "creators": [
+    {
+      "name": "Dessena, Gabriele",
+      "affiliation": "Universidad Carlos III de Madrid",
+      "orcid": "0000-0001-7394-9303"
+    }
+  ],
+  "access_right": "open",
+  "license": "gpl-3.0-only",
+  "language": "eng",
+  "keywords": [
+    "Loewner Framework",
+    "modal analysis",
+    "system identification",
+    "tangential interpolation",
+    "complex-valued data partitioning",
+    "MATLAB"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2612.02349",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.euromechsol.2024.105495",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1155/2023/1891062",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Department of Aerospace Engineering, Universidad Carlos III de Madrid (ROR https://ror.org/03ths8210). Funding: grant JDC2024-055593-I funded by MICIU/AEI/10.13039/501100011033 and by ESF+; project PID2024-162024OB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU."
+}

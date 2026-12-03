@@ -17,9 +17,8 @@ function [id, model, fit] = iLF(FRF, freq, options)
 %   into the left half-plane, and one mode is returned per finite pole
 %   with positive imaginary part: the positive-frequency data constrain
 %   these poles only, and in the complex partition a pole may have no
-%   conjugate partner, so no pairing is attempted. Called by
-%   tutorial_plain.m; the first output is the input of
-%   Utilities/stabilisation_diagram.m.
+%   conjugate partner, so no pairing is attempted. The first output is
+%   the input of stabilisation_diagram.m.
 %
 %   Example:
 %     opts = struct('order', 12:2:80, 'partition', 'complex', 'seed', 42);

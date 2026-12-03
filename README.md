@@ -1,10 +1,10 @@
 # A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXX) <!-- replace XXXXXXXX with the Zenodo DOI of the first GitHub release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756623.svg)](https://doi.org/10.5281/zenodo.24756623)
 
-**Author:** Gabriele Dessena
+**Author:** Gabriele Dessena <a href="https://orcid.org/0000-0001-7394-9303"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" alt="ORCID iD" width="16" height="16"></a> [0000-0001-7394-9303](https://orcid.org/0000-0001-7394-9303)
 
-Department of Aerospace Engineering, Universidad Carlos III de Madrid, Spain
+Department of Aerospace Engineering, [Universidad Carlos III de Madrid](https://ror.org/03ths8210), Spain
 
 This repo contains the code for the preprint:
 
@@ -65,7 +65,7 @@ The code in this repository is released under the GNU General Public License v3.
 
 ## Repository citation
 
-G. Dessena, A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis. (2026). Department of Aerospace Engineering, Universidad Carlos III de Madrid. doi: to be assigned.
+G. Dessena, A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis. (2026). Department of Aerospace Engineering, Universidad Carlos III de Madrid. doi: [10.5281/zenodo.24756623](https://doi.org/10.5281/zenodo.24756623).
 
 ## Acknowledgements
 
